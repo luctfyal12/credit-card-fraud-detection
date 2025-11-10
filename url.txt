@@ -1,0 +1,2 @@
+https://www.kaggle.com/datasets/teamincribo/credit-card-fraud/data?select=README.md
+https://credit-card-fraud-detector-hck.streamlit.app/
