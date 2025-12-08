@@ -4,7 +4,6 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-ScikitLearn-orange?logo=scikitlearn)
 ![Streamlit](https://img.shields.io/badge/Web%20App-Streamlit-red?logo=streamlit)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -155,4 +154,3 @@ Example of prediction results:
 
 ---
 
-⭐ *If you find this project helpful, don’t forget to give it a star on GitHub!*
